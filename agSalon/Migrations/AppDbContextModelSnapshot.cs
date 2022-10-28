@@ -36,6 +36,10 @@ namespace agSalon.Migrations
                         .HasColumnType("int")
                         .HasColumnName("group_id");
 
+                    b.Property<int>("IsPaid")
+                        .HasColumnType("int")
+                        .HasColumnName("paid");
+
                     b.Property<int>("IsRendered")
                         .HasColumnType("int")
                         .HasColumnName("rendered");
