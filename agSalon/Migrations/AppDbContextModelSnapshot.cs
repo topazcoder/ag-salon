@@ -366,31 +366,9 @@ namespace agSalon.Migrations
                         .HasColumnType("varchar(45)")
                         .HasColumnName("address");
 
-                    b.Property<DateTime>("DateBirth")
-                        .HasColumnType("date")
-                        .HasColumnName("date_birth");
-
                     b.Property<int>("Gender")
                         .HasColumnType("int")
                         .HasColumnName("gender");
-
-                    b.Property<string>("Name")
-                        .IsRequired()
-                        .HasMaxLength(20)
-                        .HasColumnType("varchar(20)")
-                        .HasColumnName("name");
-
-                    b.Property<string>("Phone")
-                        .IsRequired()
-                        .HasMaxLength(13)
-                        .HasColumnType("varchar(13)")
-                        .HasColumnName("phone");
-
-                    b.Property<string>("Surname")
-                        .IsRequired()
-                        .HasMaxLength(45)
-                        .HasColumnType("varchar(45)")
-                        .HasColumnName("surname");
 
                     b.HasKey("Id");
 
